@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "source": "BRUNO_QUANT_AB12",
+  "paperOnly": true,
+  "version": "1.2.0",
+  "generatedAt": "2026-12-16T13:58:01.098694+00:00",
+  "status": "WAITING_FOR_FIRST_BAR",
+  "A": {
+    "events": 0,
+    "observations": 0,
+    "pending": 0,
+    "open": 0,
+    "closed": 0,
+    "missed": 0,
+    "avg_r": null,
+    "win_rate": null,
+    "profit_factor": null
+  },
+  "B": {
+    "events": 0,
+    "observations": 0,
+    "pending": 0,
+    "open": 0,
+    "closed": 0,
+    "missed": 0,
+    "avg_r": null,
+    "win_rate": null,
+    "profit_factor": null
+  }
+}
