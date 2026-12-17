@@ -3,8 +3,8 @@
   "source": "BRUNO_QUANT_AB12",
   "paperOnly": true,
   "version": "1.2.0",
-  "generatedAt": "2026-12-17T21:44:36.177295+00:00",
-  "status": "MARKET_CLOSED",
+  "generatedAt": "2026-12-17T21:57:36.899139+00:00",
+  "status": "V11_STALE",
   "A": {
     "events": 0,
     "observations": 1054,
@@ -26,9 +26,5 @@
     "avg_r": null,
     "win_rate": null,
     "profit_factor": null
-  },
-  "sessionDate": "2026-12-17",
-  "regime": "Risk-off",
-  "matchedCount": 0,
-  "candidateCount": 20
+  }
 }
