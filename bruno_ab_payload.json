@@ -3,11 +3,11 @@
   "source": "BRUNO_QUANT_AB12",
   "paperOnly": true,
   "version": "1.2.0",
-  "generatedAt": "2026-12-17T17:29:53.849313+00:00",
+  "generatedAt": "2026-12-17T17:35:27.221489+00:00",
   "status": "COMPARISON_READY",
   "A": {
     "events": 0,
-    "observations": 750,
+    "observations": 769,
     "pending": 0,
     "open": 0,
     "closed": 0,
@@ -18,7 +18,7 @@
   },
   "B": {
     "events": 0,
-    "observations": 750,
+    "observations": 769,
     "pending": 0,
     "open": 0,
     "closed": 0,
