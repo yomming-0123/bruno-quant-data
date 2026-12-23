@@ -3,8 +3,8 @@
   "source": "BRUNO_QUANT_AB12",
   "paperOnly": true,
   "version": "1.2.0",
-  "generatedAt": "2026-12-23T14:43:00.807463+00:00",
-  "status": "WAITING_FOR_FIRST_BAR",
+  "generatedAt": "2026-12-23T14:47:54.503005+00:00",
+  "status": "WAITING_FOR_MATCHED_BARS",
   "A": {
     "events": 0,
     "observations": 2622,
