@@ -3,20 +3,9 @@
   "source": "BRUNO_QUANT_AB12",
   "paperOnly": true,
   "version": "1.2.0",
-  "generatedAt": "2026-12-28T17:01:11.264993+00:00",
+  "generatedAt": "2026-12-28T17:06:41.791993+00:00",
   "status": "COMPARISON_READY",
   "A": {
-    "events": 0,
-    "observations": 3484,
-    "pending": 0,
-    "open": 0,
-    "closed": 0,
-    "missed": 0,
-    "avg_r": null,
-    "win_rate": null,
-    "profit_factor": null
-  },
-  "B": {
     "events": 0,
     "observations": 3485,
     "pending": 0,
@@ -27,8 +16,19 @@
     "win_rate": null,
     "profit_factor": null
   },
+  "B": {
+    "events": 0,
+    "observations": 3486,
+    "pending": 0,
+    "open": 0,
+    "closed": 0,
+    "missed": 0,
+    "avg_r": null,
+    "win_rate": null,
+    "profit_factor": null
+  },
   "sessionDate": "2026-12-28",
   "regime": "Risk-on",
-  "matchedCount": 19,
+  "matchedCount": 20,
   "candidateCount": 20
 }
